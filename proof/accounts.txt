@@ -2,7 +2,6 @@ uid=1001(ali280) gid=1003(ali280) groups=1003(ali280),1001(sales280)
 uid=1002(sara280) gid=1004(sara280) groups=1004(sara280),1001(sales280)
 uid=1003(omar280) gid=1005(omar280) groups=1005(omar280),1002(hr280)
 uid=1004(zara280) gid=1006(zara280) groups=1006(zara280),1002(hr280)
-drwx------ 2 root root 4096 Jan  1 22:17 /srv/backups
 drwx------ 2 root root     4096 Jan  1 22:17 /srv/backups
 drwxrws--- 2 root hr280    4096 Jan  1 22:17 /srv/hr280
 drwxrws--- 2 root sales280 4096 Jan  1 22:17 /srv/sales280
