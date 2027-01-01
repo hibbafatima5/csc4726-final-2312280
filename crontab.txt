@@ -1,0 +1,2 @@
+30 2 * * * /home/hibba/csc4726-final-2312280/backup.sh sales280 >> /srv/backups/cron.log 2>&1
+30 2 * * * /home/hibba/csc4726-final-2312280/backup.sh hr280 >> /srv/backups/cron.log 2>&1
